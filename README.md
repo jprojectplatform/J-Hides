@@ -1,4 +1,4 @@
-# J-Hides: Steganography Tool
+# J Hides Tool
 
 ![J-Hides Banner](https://via.placeholder.com/800x200/000000/FFFFFF/?text=J-Hides+Steganography+Tool)
 
@@ -25,13 +25,13 @@ A powerful Python-based steganography tool that allows you to hide and execute p
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/JH4CK3R/J-Hides.git
+git clone https://github.com/JH4CK3R/J-Hides.git &&
 cd J-Hides
 ```
 
 2. Create and activate a virtual environment:
 ```bash
-python3 -m venv j-hides-venv
+python3 -m venv j-hides-venv &&
 source j-hides-venv/bin/activate
 ```
 
