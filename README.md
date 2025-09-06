@@ -2,7 +2,7 @@
 
 ![J-Hides Banner](https://via.placeholder.com/800x200/000000/FFFFFF/?text=J-Hides+Steganography+Tool)
 
-A powerful Python-based steganography tool that allows you to hide and execute programs within image or PDF files. Developed by security professionals for ethical hacking and digital forensics purposes.
+A powerful Python-based steganography tool that allows you to hide and execute programs within image or PDF files.
 
 ## Features
 
